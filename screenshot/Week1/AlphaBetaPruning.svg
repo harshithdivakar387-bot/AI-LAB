@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="760" viewBox="0 0 1100 760">
+<rect width="1100" height="760" fill="#f7f7f7"/>
+<rect x="30" y="24" width="1040" height="712" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<rect x="30" y="24" width="1040" height="48" rx="12" fill="#f0f2f4"/>
+<circle cx="58" cy="48" r="7" fill="#f28b82"/><circle cx="82" cy="48" r="7" fill="#fbbc04"/><circle cx="106" cy="48" r="7" fill="#81c995"/>
+<text x="135" y="54" font-family="Arial" font-size="17" fill="#333">Week 1 — Alpha-Beta Pruning | Jupyter Notebook</text>
+<text x="60" y="112" font-family="Arial" font-size="25" font-weight="bold" fill="#202124">Program 1(b): Tic-Tac-Toe using Alpha-Beta Pruning</text>
+<text x="60" y="148" font-family="Arial" font-size="16" fill="#5f6368">Sample board: Human X has played in square 1</text>
+<rect x="55" y="174" width="990" height="410" rx="8" fill="#202124"/>
+<text x="80" y="210" font-family="Consolas, monospace" font-size="16" fill="#9cdcfe"># Alpha-Beta search and Minimax node comparison</text>
+<text x="80" y="246" font-family="Consolas, monospace" font-size="16" fill="#d4d4d4">def alpha_beta(board, player, alpha, beta):</text>
+<text x="105" y="274" font-family="Consolas, monospace" font-size="16" fill="#d4d4d4">if player == 'O':</text>
+<text x="130" y="302" font-family="Consolas, monospace" font-size="16" fill="#d4d4d4">best = -float('inf')</text>
+<text x="130" y="330" font-family="Consolas, monospace" font-size="16" fill="#d4d4d4">for each legal move:</text>
+<text x="155" y="358" font-family="Consolas, monospace" font-size="16" fill="#d4d4d4">score = alpha_beta(child, 'X', alpha, beta)</text>
+<text x="155" y="386" font-family="Consolas, monospace" font-size="16" fill="#d4d4d4">alpha = max(alpha, best)</text>
+<text x="155" y="414" font-family="Consolas, monospace" font-size="16" fill="#d4d4d4">if beta &lt;= alpha: break</text>
+<text x="80" y="462" font-family="Consolas, monospace" font-size="16" fill="#9cdcfe"># Run sample position and compare search nodes</text>
+<text x="80" y="490" font-family="Consolas, monospace" font-size="16" fill="#d4d4d4">move, score = computer_move(board)</text>
+<text x="80" y="518" font-family="Consolas, monospace" font-size="16" fill="#d4d4d4">print("Computer chooses square:", move + 1)</text>
+<text x="80" y="546" font-family="Consolas, monospace" font-size="16" fill="#d4d4d4">print("Alpha-Beta nodes:", alpha_nodes)</text>
+<text x="60" y="620" font-family="Arial" font-size="19" font-weight="bold" fill="#202124">Output</text>
+<rect x="55" y="638" width="990" height="76" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="78" y="666" font-family="Consolas, monospace" font-size="16" fill="#24292f">Computer chooses square: 5   |   Evaluation score: 0</text>
+<text x="78" y="695" font-family="Consolas, monospace" font-size="16" fill="#24292f">Alpha-Beta nodes: 4089   |   Minimax nodes: 59704   |   Nodes reduced by: 93.2%</text>
+</svg>
