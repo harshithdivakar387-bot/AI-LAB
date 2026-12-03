@@ -15,6 +15,7 @@ AI Lab practical notebooks for USN **1BM24CS112**.
 | 7 | `1BM24CS112_Week7_FOL_Unification.ipynb` | First-order logic unification |
 | 8 | `1BM24CS112_Week8_FOL_ForwardBackwardChaining.ipynb` | Forward and backward chaining |
 | 9 | `1BM24CS112_Week9_FOL_Resolution.ipynb` | First-order logic resolution |
+| 10 | `1BM24CS112_Week10_TicTacToe_AlphaBeta.ipynb` | Tic-Tac-Toe minimax with alpha–beta pruning |
 
 ## Setup
 
